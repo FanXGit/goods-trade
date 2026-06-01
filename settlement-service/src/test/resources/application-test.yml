@@ -1,0 +1,22 @@
+spring:
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    table: flyway_settlement_history
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+
+clients:
+  order:
+    url: http://localhost:8085
+  account:
+    url: http://localhost:8084
+  merchant:
+    url: http://localhost:8082
+
+app:
+  settlement:
+    zone: Asia/Shanghai
+    cron: "0 0 1 * * ?"
